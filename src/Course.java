@@ -42,8 +42,8 @@ public class Course {
         if(highest == null){
           highest = students[i];
         }
-        if(student.getCredits() > highest.getCredits() ){
-          highest = student[i];
+        if(students[i].getCredits() > highest.getCredits() ){
+          highest = students[i];
         }
       }
     }
